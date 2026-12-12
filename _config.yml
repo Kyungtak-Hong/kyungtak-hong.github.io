@@ -12,6 +12,7 @@ email: hong420@purdue.edu
 description: >
   Personal academic website of Kyungtak Hong, Ph.D. candidate in Mathematics at Purdue University.
 baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://kyungtak-hong.github.io"
 
 # Build settings
 markdown: kramdown
@@ -21,3 +22,6 @@ excerpt_separator: "\n\n"
 incremental: false
 
 category_list: [ Algebra, Analysis, Geometry, Etc ]
+
+plugins:
+  - jekyll-sitemap
