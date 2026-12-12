@@ -25,3 +25,8 @@ category_list: [ Algebra, Analysis, Geometry, Etc ]
 
 plugins:
   - jekyll-sitemap
+
+exclude:
+  - Obsolete/
+  - _posts/
+  - blog/
