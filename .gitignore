@@ -2,3 +2,36 @@ _site/
 .sass-cache/
 .jekyll-cache/
 .jekyll-metadata
+
+# Local LaTeX sources (keep local-only; only compiled PDFs are tracked)
+*.tex
+*.bib
+*.sty
+*.cls
+*.bst
+
+# LaTeX auxiliary and build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.vrb
+*.xdv

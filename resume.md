@@ -5,7 +5,7 @@ permalink: /resume/
 order: 3
 ---
 
-*Full version available for download: **[Curriculum Vitae (PDF)](/files/CV_Kyungtak_Hong.pdf)***
+*Full version available for download: **[Curriculum Vitae (PDF)](/files/cv/CV_Kyungtak_Hong.pdf)***
 
 ## Education
 
