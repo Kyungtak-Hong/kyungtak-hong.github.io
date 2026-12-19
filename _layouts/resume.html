@@ -5,6 +5,9 @@ layout: default
 <script type="text/javascript">{% include embed-resize.js %}</script>
 <div class="wrapper">
   <article class="resume">
+    {% if page.title and page.permalink != "/" %}
+      <h1 class="sr-only">{{ page.title }}</h1>
+    {% endif %}
     <div class="post-content">
       {{ content }}
     </div>

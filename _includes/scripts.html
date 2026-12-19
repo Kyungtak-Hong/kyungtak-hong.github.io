@@ -38,10 +38,37 @@ processEscapes: true
       }
     }
   }
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", markExternalLinks);
-  } else {
+  function initNavToggle() {
+    var nav = document.querySelector(".site-nav");
+    if (!nav) return;
+    var btn = nav.querySelector("button.menu-icon");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var isOpen = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) {
+        nav.classList.remove("is-open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.focus();
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (nav.classList.contains("is-open") && !nav.contains(e.target)) {
+        nav.classList.remove("is-open");
+        btn.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+  function onReady() {
     markExternalLinks();
+    initNavToggle();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", onReady);
+  } else {
+    onReady();
   }
 })();
 </script>

@@ -28,7 +28,7 @@ order: 1
         <img src="/image/resume/profile.jpg" alt="Kyungtak Hong">
     </div>
     <div id="info">
-        <div id="info-name">Kyungtak Brian Hong <sup>홍경탁</sup></div>
+        <h1 id="info-name">Kyungtak Brian Hong <sup lang="ko">홍경탁</sup></h1>
         <a href="mailto:hong420@purdue.edu">hong420@purdue.edu</a>
         <div id="status">Ph.D. Candidate in Mathematics, Purdue University</div>
     </div>
@@ -55,9 +55,9 @@ My primary research areas are **representation theory** and **mathematical physi
 * **Address:** Department of Mathematics, Purdue University, 150 N. University Street, West Lafayette, IN 47907, USA
 
 <div class="chalkboard-container">
-  <img src="/image/Wabash.jpg" alt="Chalkboard portrait" style="width: 100%; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  <img src="/image/Wabash.jpg" alt="Chalkboard portrait drawn by Estepan Ashkarian showing Alex Hsu, Estepan Ashkarian, Kyungtak Hong, and Carlos Agrinsoni" style="width: 100%; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
   aspect-ratio: 16 / 9; object-fit: cover; object-position: top; transform: translateZ(0); backface-visibility: hidden;">
-  <p style="font-size: 0.76rem; color: #777; margin-top: 0.4rem; line-height: 1.35;">
+  <p style="font-size: 0.76rem; color: #666; margin-top: 0.4rem; line-height: 1.35;">
     Chalkboard portrait drawn by <a href="https://sites.google.com/view/estepan-ashkarian/home" target="_blank" style="white-space: nowrap;">Estepan Ashkarian</a>.<br>
     Top: <a href="https://alexanderhsu.com/" target="_blank">Alex Hsu</a>.<br>
     Bottom: Estepan, me, <a href="https://cagrinso-github-io.vercel.app" target="_blank">Carlos Agrinsoni</a>.
