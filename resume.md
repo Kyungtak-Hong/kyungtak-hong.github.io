@@ -56,4 +56,4 @@ order: 3
 * **AGNES (Algebraic Geometry Northeastern Series)**, University of Pennsylvania, Philadelphia, PA <sup>2023</sup>
 * **K-Theory, Algebraic Cycles and Mathematical Physics**, The Ohio State University, Columbus, OH <sup>2023</sup>
 
-<div id="update-date">Last updated: November 12, 2026</div>
+<div id="update-date">Last updated: December 18, 2026</div>
