@@ -16,7 +16,7 @@ order: 5
 .cello-photo-mobile {
   display: none;
 }
-@media (max-width: 640px) {
+@media (max-width: 900px) {
   .cello-photo-desktop {
     display: none;
   }

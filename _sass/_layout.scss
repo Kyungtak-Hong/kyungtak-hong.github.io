@@ -10,12 +10,14 @@
     z-index: 10;
     width: 20%;
     height: 100%;
+    overflow-y: auto;
     background: #B1D690;
     @include media-query($on-palm) {
         position: relative;
         width: 100%;
         min-width: 0;
         height: auto;
+        overflow-y: visible;
     }
 }
 
